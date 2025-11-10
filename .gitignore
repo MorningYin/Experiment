@@ -1,0 +1,40 @@
+# Python 缓存文件
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# 数据目录
+*_data/
+
+# 实验产出目录
+*_sae/
+in_memory_modify_results_*/
+sae_linear_out_v2/
+
+# 环境变量和配置文件
+.env
+.env.local
+*.log
+
+# 系统文件
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE 文件
+.vscode/
+.idea/
+*.iml
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# 临时文件
+*.tmp
+*.bak
+*.cache
+
