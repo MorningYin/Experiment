@@ -1,6 +1,7 @@
 {
   "google/gemma-2-9b-it": {
-    "exp_dir": "/root/Experiment/Gemma-2-9b-pt-res_sae",
+    "model_name": "google/gemma-2-9b-it",
+    "data_dir": "/root/Experiment/Gemma-2-9b-pt-res_sae",
     "release": "gemma-scope-9b-pt-res",
     "layers": {
       "0": "layer_0/width_16k/average_l0_68",
@@ -48,7 +49,8 @@
     }
   },
   "llama-3.1-8b-instruct": {
-    "exp_dir": "/root/Experiment/llama_scope_lxr_8x_sae",
+    "model_name": "/root/autodl-tmp/Projects/models/Meta-Llama-3.1-8B-Instruct/LLM-Research/Meta-Llama-3.1-8B-Instruct",
+    "data_dir": "/root/Experiment/data/LLaMA-3.1-8B-IT.jsonl",
     "release": "llama_scope_lxr_8x",
     "layers": {
       "0": "l0r_8x",
